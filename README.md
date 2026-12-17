@@ -1,0 +1,1 @@
+# Conversor_pixel_RGB_Escala_Cinza
